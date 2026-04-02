@@ -2,7 +2,7 @@
 
 An agentic coding CLI that works with **free local models** via [Ollama](https://ollama.com/), no API keys required.
 
-Forked from [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) with modifications to support OpenAI-compatible providers (Ollama, LM Studio, etc.), so you can use free models like Qwen, Llama, Mistral and more.
+Cloned from [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) with modifications to support OpenAI-compatible providers (Ollama, LM Studio, etc.), so you can use free models like Qwen, Llama, Mistral and more.
 
 ## What We Changed
 
