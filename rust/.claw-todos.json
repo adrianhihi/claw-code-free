@@ -1,0 +1,17 @@
+[
+  {
+    "content": "Diagnose current shell environment and available executables",
+    "activeForm": "Root cause: `sh` not in PATH on Windows, `command -v` via `sh` fails too",
+    "status": "completed"
+  },
+  {
+    "content": "Fix bash and PowerShell shell resolution for Windows",
+    "activeForm": "Fixed bash.rs and lib.rs with Windows-aware shell detection",
+    "status": "completed"
+  },
+  {
+    "content": "Verify all shells work after fix",
+    "activeForm": "Cannot run cargo build/test without shell access — needs rebuild after these changes",
+    "status": "pending"
+  }
+]
